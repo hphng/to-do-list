@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"todo-cli/command"
+	"todo/command"
 )
 
 func main() {
